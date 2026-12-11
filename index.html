@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VINYL NOIR — коллекционные пластинки</title>
+  <meta name="description" content="VINYL NOIR — магазин коллекционных пластинок в Москве. Первопрессы, редкие тиражи и архивы частных коллекций. Ручная проверка, грейдинг, комната прослушивания.">
+  <meta property="og:title" content="VINYL NOIR — коллекционные пластинки">
+  <meta property="og:description" content="Первопрессы, редкие тиражи и архивы частных коллекций. Отобрано вручную, проверено по одной дорожке.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vinyl-noir.github.io/">
+  <meta property="og:image" content="https://vinyl-noir.github.io/assets/img/hero.jpg">
+  <meta name="theme-color" content="#0a0a0a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicStore",
+    "name": "VINYL NOIR",
+    "description": "Магазин коллекционных пластинок в Москве: первопрессы, редкие тиражи и архивы частных коллекций.",
+    "url": "https://vinyl-noir.github.io/",
+    "image": "https://vinyl-noir.github.io/assets/img/hero.jpg",
+    "telephone": "+7-495-120-33-45",
+    "email": "archive@vinylnoir.ru",
+    "priceRange": "₽₽₽",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Столярный переулок, 3, стр. 2",
+      "addressLocality": "Москва",
+      "addressCountry": "RU"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "12:00",
+      "closes": "21:00"
+    }]
+  }
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/prata-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="sr-only" href="#main">Перейти к содержанию</a>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="catalog.html">Коллекция</a>
+        <a href="#new">Поступления</a>
+        <a href="#about">О магазине</a>
+        <a href="#services">Сервис</a>
+      </nav>
+
+      <a class="brand" href="index.html" aria-label="VINYL NOIR — на главную">
+        <span class="brand__name">VINYL NOIR</span>
+        <span class="brand__sub">Коллекционные пластинки · Москва</span>
+      </a>
+
+      <div class="header__actions">
+        <a class="header__action header__action--search" href="catalog.html" aria-label="Перейти к поиску по каталогу">
+          <span class="header__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          </span>
+          <span class="label">Поиск</span>
+        </a>
+        <button class="header__action" type="button" data-open-cart aria-label="Открыть корзину">
+          Корзина <span class="header__count is-zero" data-cart-count>0</span>
+        </button>
+        <button class="header__burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__top">
+      <a class="brand" href="index.html" aria-label="VINYL NOIR — на главную">
+        <span class="brand__name" style="color:#fff">VINYL NOIR</span>
+        <span class="brand__sub" style="color:rgba(255,255,255,.5)">Коллекционные пластинки · Москва</span>
+      </a>
+      <button class="menu__close" id="menuClose" type="button">Закрыть ×</button>
+    </div>
+    <nav class="menu__body" aria-label="Мобильная навигация">
+      <a class="menu__link" href="catalog.html">Коллекция <span>01</span></a>
+      <a class="menu__link" href="#new">Поступления <span>02</span></a>
+      <a class="menu__link" href="#about">О магазине <span>03</span></a>
+      <a class="menu__link" href="#services">Сервис <span>04</span></a>
+      <a class="menu__link" href="#contacts">Контакты <span>05</span></a>
+    </nav>
+    <div class="menu__foot">
+      <span>Москва · Столярный пер., 3</span>
+      <span>Вт–Сб 12:00–21:00</span>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <div class="hero__top">
+            <p class="eyebrow">Коллекционные пластинки · Москва</p>
+            <p class="eyebrow">Est. 2014 · By appointment</p>
+          </div>
+
+          <div class="hero__main">
+            <h1 class="hero__title" id="heroTitle">Тишина перед <em>первым</em> оборотом.</h1>
+            <p class="hero__sub">
+              Первопрессы, редкие тиражи и архивы частных коллекций.
+              Каждая пластинка проверена по дорожкам и описана как музейный лот.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--dark" href="catalog.html">Открыть коллекцию <span class="arr">→</span></a>
+              <a class="link-line" href="#manifesto">Как мы отбираем</a>
+            </div>
+          </div>
+
+          <div class="hero__foot">
+            <div class="hero__notes">
+              <span>Первый пресс</span>
+              <span>Ручная проверка</span>
+              <span>Доставка в жёстком кейсе</span>
+            </div>
+            <a class="hero__scroll" href="#new">
+              <svg viewBox="0 0 14 22" aria-hidden="true"><rect x="1" y="1" width="12" height="20" rx="6"/><path d="M7 5v5"/></svg>
+              Листайте
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <img src="assets/img/hero.jpg" alt="Виниловые пластинки, подвешенные на стене" fetchpriority="high">
+          <span class="hero__lot">Lot 001 · Silence / 33⅓</span>
+          <div class="hero__caption">
+            <span>Hanging records<br>Still study, 2026</span>
+            <span>VINYL NOIR<br>Archive</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>First press</span><span>Mono</span><span>180 gram</span><span>Limited</span>
+          <span>Collector’s grade</span><span>Hand checked</span><span>Moscow</span><span>Since 2014</span>
+        </div>
+        <div class="ticker__group">
+          <span>First press</span><span>Mono</span><span>180 gram</span><span>Limited</span>
+          <span>Collector’s grade</span><span>Hand checked</span><span>Moscow</span><span>Since 2014</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured -->
+    <section class="section" id="new" aria-labelledby="featuredTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow muted" style="margin-bottom:16px">Новые поступления · 01</p>
+            <h2 id="featuredTitle">Избранное недели</h2>
+          </div>
+          <div class="section-head__meta">
+            <span class="section-head__index">04 лота / обновлено сегодня</span>
+            <a class="link-line" href="catalog.html">Вся коллекция <span class="arr">→</span></a>
+          </div>
+        </div>
+
+        <div class="grid-products grid-products--featured" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="section section--dark editorial" id="manifesto" aria-labelledby="manifestoTitle">
+      <div class="container">
+        <div class="editorial__intro reveal">
+          <div class="editorial__label">
+            <span>Манифест / 02</span>
+            <span>О происхождении</span>
+          </div>
+          <h2 class="editorial__quote" id="manifestoTitle">
+            Первое издание — это не формат. <em>Это происхождение.</em>
+          </h2>
+        </div>
+
+        <div class="editorial__media">
+          <figure class="editorial__figure editorial__figure--wide reveal">
+            <img src="assets/img/wall.jpg" alt="Стена виниловых пластинок в архиве" loading="lazy">
+            <figcaption>Архив / стена первых прессов</figcaption>
+          </figure>
+          <figure class="editorial__figure editorial__figure--small reveal" data-delay="1">
+            <img src="assets/img/editorial.jpg" alt="Вращающаяся пластинка с эффектом движения" loading="lazy">
+            <figcaption>Движение / 33⅓</figcaption>
+          </figure>
+        </div>
+
+        <div class="editorial__foot reveal">
+          <p>
+            Мы не продаём «винил». Мы ищем конкретные издания: год, матрицу, завод, конверт.
+            Состояние проверяем на слух и фиксируем в карточке лота — без слова «отличное».
+          </p>
+          <a class="link-line" href="catalog.html">Смотреть отобранное <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow muted" style="margin-bottom:16px">Сервис · 03</p>
+            <h2 id="servicesTitle">Больше, чем полка с пластинками</h2>
+          </div>
+          <div class="section-head__meta">
+            <span class="section-head__index">Для коллекционеров и тех, кто только начинает</span>
+          </div>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__num">01 / Grading</span>
+            <h3>Экспертиза и грейдинг</h3>
+            <p>Сверяем матрицы, лейблы и конверты. Проверяем каждую сторону на тонарме и описываем состояние по шкале Goldmine.</p>
+            <span class="service__mark" aria-hidden="true">↗</span>
+          </article>
+          <article class="service reveal" data-delay="1">
+            <span class="service__num">02 / Delivery</span>
+            <h3>Доставка в жёстком кейсе</h3>
+            <p>Пластинка едет отдельно от конверта, в жёстком боксе с прокладками. Москва — в день заказа, Россия — 2–5 дней.</p>
+            <span class="service__mark" aria-hidden="true">↗</span>
+          </article>
+          <article class="service reveal" data-delay="2">
+            <span class="service__num">03 / Listening</span>
+            <h3>Комната прослушивания</h3>
+            <p>Linn, McIntosh и Koetsu в тихой комнате без спешки. Можно прийти со своей пластинкой или выбрать на месте.</p>
+            <span class="service__mark" aria-hidden="true">↗</span>
+          </article>
+          <article class="service reveal" data-delay="3">
+            <span class="service__num">04 / Curation</span>
+            <h3>Подбор под коллекцию</h3>
+            <p>Знаем, чего не хватает в собрании. Ищем редкие издания под запрос — от джаза 50-х до электроники нулевых.</p>
+            <span class="service__mark" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listening room -->
+    <section class="section section--line section--tight" id="room" aria-labelledby="roomTitle">
+      <div class="container room">
+        <div class="room__media reveal">
+          <img class="room__main" src="assets/img/speakers.jpg" alt="Винтажные акустические системы в комнате прослушивания" loading="lazy">
+          <img class="room__detail" src="assets/img/listen.jpg" alt="Крупный план динамика" loading="lazy">
+        </div>
+        <div class="room__content reveal" data-delay="1">
+          <p class="eyebrow">Комната прослушивания · 04</p>
+          <h2 id="roomTitle">Послушать до того, как решите.</h2>
+          <p>
+            Винтажная акустика, ламповый тракт и тишина без консультанта за спиной.
+            Записывайтесь на час — принесём несколько изданий одного альбома, чтобы услышать разницу.
+          </p>
+          <ul class="room__list">
+            <li><span>Оборудование</span><span>Linn / McIntosh / Koetsu</span></li>
+            <li><span>Сеанс</span><span>60 минут · по записи</span></li>
+            <li><span>Адрес</span><span>Столярный пер., 3, стр. 2</span></li>
+          </ul>
+          <a class="btn room__cta" href="mailto:archive@vinylnoir.ru?subject=Запись%20в%20комнату%20прослушивания">Записаться <span class="arr">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--line" id="about" aria-labelledby="aboutTitle">
+      <div class="container about">
+        <div class="about__media reveal">
+          <img src="assets/img/about.jpg" alt="Интерьер магазина пластинок" loading="lazy">
+          <div class="about__caption">Столярный переулок, 3<br>Москва · с 2014</div>
+        </div>
+        <div class="about__content reveal" data-delay="1">
+          <p class="eyebrow muted">О магазине · 05</p>
+          <h2 id="aboutTitle">Мы ищем не пластинки. Мы ищем состояние.</h2>
+          <p>
+            VINYL NOIR начался с одной коробки джазовых первопрессов, купленной в Копенгагене.
+            Сегодня это тихий магазин в Столярном переулке и архив, в котором каждая запись прошла ручную проверку.
+          </p>
+          <p>
+            Мы работаем с частными коллекциями и небольшими лейблами, не берём тиражи «на поток»
+            и не прячем дефекты за словом «винтаж». Если у пластинки есть история — вы о ней узнаете.
+          </p>
+          <dl class="about__stats">
+            <div><dt>12</dt><dd>лет поиска<br>и коллекционирования</dd></div>
+            <div><dt>4 800</dt><dd>пластинок<br>в архиве</dd></div>
+            <div><dt>38</dt><dd>стран, откуда<br>приезжают лоты</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <section class="section--tight newsletter" aria-labelledby="newsletterTitle">
+      <div class="container newsletter__grid">
+        <h2 id="newsletterTitle">Раз в месяц — письмо о редких находках.</h2>
+        <div class="newsletter__side">
+          <p>Без скидочных рассылок и «горящих предложений». Только новые лоты из архива, истории о записях и даты прослушиваний.</p>
+          <form class="newsletter__form" id="newsletterForm">
+            <label class="sr-only" for="newsletterEmail">Ваш e-mail</label>
+            <input id="newsletterEmail" name="email" type="email" placeholder="Ваш e-mail" autocomplete="email" required>
+            <button type="submit">Подписаться →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" style="align-items:flex-start" aria-label="VINYL NOIR — на главную">
+            <span class="brand__name" style="color:#fff">VINYL NOIR</span>
+            <span class="brand__sub" style="color:rgba(255,255,255,.42)">Коллекционные пластинки · Москва</span>
+          </a>
+          <p>Магазин коллекционных пластинок и комната прослушивания. Первопрессы, редкие тиражи, архивы частных коллекций.</p>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Коллекция</a></li>
+            <li><a href="#new">Поступления</a></li>
+            <li><a href="#about">О магазине</a></li>
+            <li><a href="#room">Комната прослушивания</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Сервис</h4>
+          <ul class="footer__list">
+            <li><a href="#services">Доставка</a></li>
+            <li><a href="#services">Грейдинг</a></li>
+            <li><a href="mailto:archive@vinylnoir.ru">Подбор под коллекцию</a></li>
+            <li><a href="mailto:archive@vinylnoir.ru">Подарочные сертификаты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="footer__list">
+            <li><a href="tel:+74951203345">+7 (495) 120-33-45</a></li>
+            <li><a href="mailto:archive@vinylnoir.ru">archive@vinylnoir.ru</a></li>
+            <li><span>Москва, Столярный пер., 3, стр. 2</span></li>
+            <li><span>Вт–Сб 12:00–21:00 · по записи</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> VINYL NOIR · Все права защищены</span>
+        <span>Фотографии: Pexels · Демонстрационный проект</span>
+        <span>Сделано в Москве</span>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true"><span>VINYL NOIR</span></div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Корзина">
+    <div class="drawer__head">
+      <div>
+        <span class="drawer__title">Корзина</span>
+        <span class="drawer__count" id="drawerCount">(0)</span>
+      </div>
+      <button class="drawer__close" type="button" data-close-cart aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+    <div class="drawer__foot" id="drawerFoot" hidden>
+      <div class="drawer__sum">
+        <span>Итого</span>
+        <span id="drawerTotal">0 ₽</span>
+      </div>
+      <button class="btn btn--dark btn--wide" id="checkoutBtn" type="button">Оформить заказ <span class="arr">→</span></button>
+      <p class="drawer__note">Один лот — один экземпляр. Доставка и оплата — на следующем шаге.</p>
+    </div>
+  </aside>
+
+  <!-- Checkout -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal__backdrop"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="modal__head">
+        <div>
+          <h2 id="checkoutTitle">Оформление</h2>
+          <p>Демо-интерфейс · оплата не подключена</p>
+        </div>
+        <button class="modal__close" type="button" data-close-modal aria-label="Закрыть оформление">×</button>
+      </div>
+
+      <div class="checkout">
+        <form class="checkout__form" id="checkoutForm">
+          <div class="field">
+            <label for="checkoutName">Имя и фамилия</label>
+            <input id="checkoutName" name="name" type="text" autocomplete="name" required placeholder="Анна Соколова">
+          </div>
+          <div class="field--row">
+            <div class="field">
+              <label for="checkoutPhone">Телефон</label>
+              <input id="checkoutPhone" name="phone" type="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__">
+            </div>
+            <div class="field">
+              <label for="checkoutEmail">E-mail</label>
+              <input id="checkoutEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="checkoutCity">Город</label>
+            <input id="checkoutCity" name="city" type="text" autocomplete="address-level2" required placeholder="Москва">
+          </div>
+          <div class="field">
+            <label>Доставка</label>
+            <div class="radio-group">
+              <label class="radio"><input type="radio" name="delivery" value="courier" required checked> Курьер по Москве</label>
+              <label class="radio"><input type="radio" name="delivery" value="pickup"> Самовывоз</label>
+            </div>
+          </div>
+          <div class="field">
+            <label>Оплата</label>
+            <div class="radio-group">
+              <label class="radio"><input type="radio" name="payment" value="card" required checked> Картой онлайн</label>
+              <label class="radio"><input type="radio" name="payment" value="cash"> При получении</label>
+            </div>
+          </div>
+          <button class="btn btn--dark btn--wide" type="submit">Подтвердить заказ <span class="arr">→</span></button>
+          <p class="checkout__note">Нажимая кнопку, вы соглашаетесь с условиями обработки персональных данных. Это демонстрационный макет: заказ не будет отправлен, оплата не списывается.</p>
+        </form>
+
+        <aside class="checkout__summary">
+          <h3>Ваш заказ</h3>
+          <div class="checkout__items" id="checkoutItems"></div>
+          <div class="checkout__total">
+            <span>Итого</span>
+            <span id="checkoutTotal">0 ₽</span>
+          </div>
+          <p class="checkout__note">Каждый лот — единственный экземпляр. После подтверждения мы зарезервируем его на 24 часа.</p>
+        </aside>
+      </div>
+
+      <div class="success" id="checkoutSuccess">
+        <div class="success__mark" aria-hidden="true">✓</div>
+        <p class="eyebrow muted">Принято</p>
+        <h3>Спасибо. Лот ваш.</h3>
+        <p>Мы свяжемся в течение рабочего дня, подтвердим состояние пластинки и согласуем доставку.</p>
+        <p class="order-no" id="orderNumber">Заказ VN-000000</p>
+        <a class="btn" href="catalog.html">Вернуться в коллекцию <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

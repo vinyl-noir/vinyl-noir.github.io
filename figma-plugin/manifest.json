@@ -1,0 +1,12 @@
+{
+  "name": "VINYL NOIR — дизайн",
+  "id": "vinyl-noir-design-2026",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "menu": [
+    { "name": "Создать дизайн", "command": "create" },
+    { "name": "Открыть окно", "command": "open" }
+  ]
+}
