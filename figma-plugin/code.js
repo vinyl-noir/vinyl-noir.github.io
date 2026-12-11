@@ -117,6 +117,14 @@ async function loadFonts() {
   return { display: display, body: body, medium: medium, mono: mono };
 }
 
+async function setPage(page) {
+  if (typeof figma.setCurrentPageAsync === "function") {
+    await figma.setCurrentPageAsync(page);
+  } else {
+    figma.currentPage = page;
+  }
+}
+
 function addFrame(parent, name, x, y, w, h, bg, clips) {
   const f = figma.createFrame();
   f.name = name;
@@ -957,9 +965,12 @@ function buildMobile(page, x, y) {
 
 /* ---------- styles ---------- */
 
-function createStyles() {
+async function createStyles() {
   try {
-    const exists = figma.getLocalPaintStyles().some(function (s) {
+    const local = typeof figma.getLocalPaintStylesAsync === "function"
+      ? await figma.getLocalPaintStylesAsync()
+      : figma.getLocalPaintStyles();
+    const exists = local.some(function (s) {
       return s.name === "VN / Ink";
     });
     if (exists) return;
@@ -1014,12 +1025,14 @@ async function createAll() {
       page = figma.createPage();
       page.name = "VINYL NOIR — Design";
     } else {
+      await setPage(page);
+      if (typeof page.loadAsync === "function") await page.loadAsync();
       for (const child of page.children.slice()) child.remove();
     }
-    figma.currentPage = page;
+    await setPage(page);
     page.backgrounds = [solid(C.paper)];
 
-    createStyles();
+    await createStyles();
 
     status("Собираем обложку и дизайн-систему…");
     const cover = buildCover(page, 0, 0);

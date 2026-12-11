@@ -1,4 +1,4 @@
-# Собирает code.js: встраивает фотографии из images/ в src/code.js
+﻿# Собирает code.js: встраивает фотографии из images/ в src/code.js
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $srcPath = Join-Path $root "src\code.js"
@@ -15,4 +15,4 @@ foreach ($f in $files) {
 $json = "{`n" + ($pairs -join ",`n") + "`n}"
 $code = $src.Replace("const IMAGES = __IMAGES__;", "const IMAGES = $json;")
 [IO.File]::WriteAllText($outPath, $code, (New-Object System.Text.UTF8Encoding($false)))
-Write-Host "Готово: $outPath ($([math]::Round((Get-Item $outPath).Length / 1MB, 2)) МБ)"
+Write-Host "Built: $outPath ($([math]::Round((Get-Item $outPath).Length / 1MB, 2)) MB)"
