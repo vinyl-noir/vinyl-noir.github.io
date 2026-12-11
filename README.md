@@ -2,7 +2,7 @@
 
 Магазин коллекционных пластинок. Строго чёрно-белый, с реальными фотографиями, каталогом, карточкой лота, корзиной и демонстрационным оформлением заказа.
 
-**Планируемая ссылка:** [https://vinyl-noir.github.io/](https://vinyl-noir.github.io/)  
+**Сайт:** [https://vinyl-noir.github.io/](https://vinyl-noir.github.io/) — опубликован.  
 В адресе — только имя магазина. Без имени владельца.
 
 ---
@@ -66,40 +66,26 @@ Figma не позволяет создать файл снаружи через 
 
 ---
 
-## GitHub: организация и ссылка
+## GitHub: организация и ссылка — готово
 
-Проверенная свободная организация: **`vinyl-noir`**  
-Репозиторий: **`vinyl-noir.github.io`**  
-Ссылка: **`https://vinyl-noir.github.io/`**
+- Организация: **`vinyl-noir`** — создана.
+- Репозиторий: **`vinyl-noir.github.io`** — публичный.
+- GitHub Pages: **main / (root)**, HTTPS включён.
+- Сайт: **https://vinyl-noir.github.io/** — уже открывается.
 
 Именно такая связка даёт адрес, в котором есть только имя магазина: организация `vinyl-noir` + корневой репозиторий `vinyl-noir.github.io`.
 
-### Что нужно сделать вручную
+Обновление сайта после правок:
 
-GitHub не даёт создать организацию через API — это может сделать только владелец аккаунта в браузере (6 кликов). Дальше всё уже готово к публикации.
+```bash
+git add -A
+git commit -m "Update store"
+git push
+```
 
-1. Войдите в GitHub → **Settings → Organizations → New organization**.
-2. Создайте бесплатную организацию с именем **`vinyl-noir`**.
-3. Создайте в ней **публичный** репозиторий **`vinyl-noir.github.io`** (без README, без .gitignore).
-4. В папке проекта выполните:
-   ```bash
-   git remote add origin https://github.com/vinyl-noir/vinyl-noir.github.io.git
-   git branch -M main
-   git push -u origin main
-   ```
-5. В репозитории: **Settings → Pages → Source: Deploy from a branch → Branch: main / (root) → Save**.
-6. Через 1–2 минуты сайт откроется по адресу `https://vinyl-noir.github.io/`.
+Pages пересоберётся автоматически за 1–2 минуты.
 
-> Если имя `vinyl-noir` окажется занято к моменту создания, используйте `vinylnoir` или `vinyl-noir-store`. Тогда нужно заменить домен в `index.html`, `catalog.html`, `product.html`, `robots.txt`, `sitemap.xml` — это одна операция поиска/замены.
-
-### Если хотите, чтобы я опубликовал сам
-
-Организацию всё равно нужно создать вам. После этого можно:
-- добавить меня коллаборатором с правом записи в репозиторий, или
-- выдать fine-grained token только на этот репозиторий (Contents: Read and write), или
-- добавить SSH deploy key.
-
-Пароль от GitHub присылать не нужно. После доступа я запушу репозиторий и включу Pages.
+> Если понадобится другая организация, замените домен в `index.html`, `catalog.html`, `product.html`, `robots.txt`, `sitemap.xml` — это одна операция поиска/замены.
 
 ---
 
