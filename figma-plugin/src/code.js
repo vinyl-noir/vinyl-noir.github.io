@@ -1049,7 +1049,9 @@ async function createAll() {
     figma.currentPage.selection = [cover];
     figma.viewport.scrollAndZoomIntoView([cover]);
     figma.notify("VINYL NOIR: дизайн готов");
-    figma.ui.postMessage({ type: "done" });
+    try {
+      figma.ui.postMessage({ type: "done" });
+    } catch (e) {}
   } catch (e) {
     fail(e);
   }
